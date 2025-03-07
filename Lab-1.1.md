@@ -272,3 +272,21 @@ Now we can access the web page
 ![image](https://github.com/user-attachments/assets/b525d03b-3d16-4213-9175-4fc5b76551c8)
 
 
+***
+
+# Configuring rsyslog services on log01
+
+Run the command `systemctl status rsyslog` to make sure it is running on log01
+
+![image](https://github.com/user-attachments/assets/6d413a15-4aef-4a3c-899b-368ca9b3c26e)
+
+
+On log01, the /etc/rsyslog.conf file needs to be modified to receive syslog messages over ports 514 tcp and udp.  Uncomment the appropriate lines (see below) and restart the rsyslog service.
+
+Run the command `nano /etc/rsyslog.conf` to be able to edit the file and comment these in
+
+![image](https://github.com/user-attachments/assets/9e7f4cae-819e-43f9-b5c5-f8d7909bb4c9)
+
+
+
+
