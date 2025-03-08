@@ -299,5 +299,41 @@ I then ran the commands we ran earlier in the lab to add port 514 to our firewal
 
 
 
-Now go into our Web01 box
+Now go into our Web01 box run the command `sudo nano /etc/rsyslog.d/sec350.conf` and add the following to the file, then save it
+
+
+![image](https://github.com/user-attachments/assets/b793f085-7708-45ca-8fca-5a4895e298e6)
+
+
+
+***
+
+
+# Test rsyslog messaging from web01 to log01
+
+On log01, tail -f the /var/log/messages file
+
+![image](https://github.com/user-attachments/assets/626b8939-cedc-4c27-bff4-0ce89fd615c0)
+
+
+On web01, use the local logger utility to send a syslog message
+
+![image](https://github.com/user-attachments/assets/51ac41ab-b3f4-4b3f-b946-3179c339010a)
+
+
+### Deliverable 7
+
+![image](https://github.com/user-attachments/assets/a16fbaf1-a811-4456-aa09-57eed13c81e4)
+
+
+***
+
+# rw01->SSH->web01->SSH->log01
+
+From rw01, use a SSH session to login to web01, from that SSH session login to log01.
+
+### Deliverable 8
+
+![image](https://github.com/user-attachments/assets/c19e9174-1f95-4a7e-8a39-3efd1c5e373e)
+
 
