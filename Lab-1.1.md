@@ -285,8 +285,19 @@ On log01, the /etc/rsyslog.conf file needs to be modified to receive syslog mess
 
 Run the command `nano /etc/rsyslog.conf` to be able to edit the file and comment these in
 
-![image](https://github.com/user-attachments/assets/9e7f4cae-819e-43f9-b5c5-f8d7909bb4c9)
+![image](https://github.com/user-attachments/assets/532736d0-cb39-4146-b70b-0dae162a0117)
+
+
+I then ran the commands we ran earlier in the lab to add port 514 to our firewall
+
+
+![image](https://github.com/user-attachments/assets/53470840-4881-41cd-b6fd-c03b9dbbc05d)
 
 
 
+![image](https://github.com/user-attachments/assets/3e709ed4-36cf-492c-9c38-c89ba23e111b)
+
+
+
+Now go into our Web01 box
 
