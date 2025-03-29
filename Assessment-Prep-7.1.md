@@ -31,28 +31,6 @@ WKS1 should use dhcp addressing
 
 # Setups of Boxes:
 
-## Travler - 
-
-Network Adapters: 
-
-![image](https://github.com/user-attachments/assets/564e39d1-d86c-4b80-ba98-04ef9e71f4e0)
-
-IP:
-
-![image](https://github.com/user-attachments/assets/0ebee583-7b92-4db6-8fc6-c0ccd8062831)
-
-New User:
-
-![image](https://github.com/user-attachments/assets/cbcb63dc-4427-4b7e-a662-08ee2959accd)
-
-Admin:
-
-![image](https://github.com/user-attachments/assets/5390c58c-3d36-4f55-96e7-1599f90bc279)
-
-Rename PC:
-
-![image](https://github.com/user-attachments/assets/28159de8-14f1-40d7-ac6c-54f0121bfb90)
-
 
 ## Edge01 - 
 
@@ -68,3 +46,42 @@ Configure:
 ![image](https://github.com/user-attachments/assets/21aec813-8e99-47d8-a8f7-986069655030)
 
 
+![image](https://github.com/user-attachments/assets/9b79c22a-7c65-4784-a1b9-e9b0848c898c)
+
+
+![image](https://github.com/user-attachments/assets/54bc9246-2ca8-4405-8b67-958d68e10e79)
+
+![image](https://github.com/user-attachments/assets/f491b0f6-bee2-41a4-a75c-9daa8b6d8fa0)
+
+(take a snapshot)
+
+## Travler - 
+
+Network Adapters: 
+
+![image](https://github.com/user-attachments/assets/564e39d1-d86c-4b80-ba98-04ef9e71f4e0)
+
+IP:
+
+![image](https://github.com/user-attachments/assets/0ebee583-7b92-4db6-8fc6-c0ccd8062831)
+
+New User:
+
+![image](https://github.com/user-attachments/assets/098f4f2b-cde1-49c9-ac3c-060091f1e7ac)
+
+Admin:
+
+![image](https://github.com/user-attachments/assets/86a9eac2-b2d6-4ee9-863f-698ebca4eccc)
+
+Rename PC:
+
+![image](https://github.com/user-attachments/assets/af4544a8-0509-4911-8fc4-5ca95a6836df)
+
+Then restart your PC and log in with your named user.
+(take a snapshot)
+
+## Nginx
+
+Network Adapters:
+
+![image](https://github.com/user-attachments/assets/ba3743b6-0754-4e7b-9799-d8372b7d02c7)
