@@ -39,7 +39,7 @@ Network Adapters:
 
 IP:
 
-![image](https://github.com/user-attachments/assets/3305c0c7-208d-4e6d-9f43-47857ead0308)
+![image](https://github.com/user-attachments/assets/c8b33fd1-2d27-4efa-afb3-ecc9df499ef3)
 
 New User:
 
