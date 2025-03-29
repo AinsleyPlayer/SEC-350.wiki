@@ -39,7 +39,7 @@ Network Adapters:
 
 IP:
 
-![image](https://github.com/user-attachments/assets/c8b33fd1-2d27-4efa-afb3-ecc9df499ef3)
+![image](https://github.com/user-attachments/assets/0ebee583-7b92-4db6-8fc6-c0ccd8062831)
 
 New User:
 
@@ -62,16 +62,8 @@ Network Adapters:
 
 Configure:
 
-![image](https://github.com/user-attachments/assets/2f7b2e10-29f5-4970-8b2a-d0cd5211011c)
+![image](https://github.com/user-attachments/assets/33ce5b13-20a6-4eb1-a434-8d67d7a40f5c)
 
 
-![image](https://github.com/user-attachments/assets/34f60322-0eca-4fd1-814a-755efc6c3185)
-
-
-## Jump
-
-Network Adapters:
-
-![image](https://github.com/user-attachments/assets/0b879dcb-d37f-447a-b7d6-d6fe65dc634e)
 
 
