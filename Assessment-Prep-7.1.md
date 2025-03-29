@@ -54,6 +54,9 @@ Configure:
 
 (take a snapshot)
 
+
+***
+
 ## Travler - 
 
 Network Adapters: 
@@ -62,7 +65,7 @@ Network Adapters:
 
 IP:
 
-![image](https://github.com/user-attachments/assets/0ebee583-7b92-4db6-8fc6-c0ccd8062831)
+![image](https://github.com/user-attachments/assets/e86b9e01-a3e9-42c8-bfcd-6919e843b29a)
 
 New User:
 
@@ -79,8 +82,72 @@ Rename PC:
 Then restart your PC and log in with your named user.
 (take a snapshot)
 
+
+
+***
+
 ## Nginx
 
 Network Adapters:
 
 ![image](https://github.com/user-attachments/assets/ba3743b6-0754-4e7b-9799-d8372b7d02c7)
+
+Configure:
+
+Run the command `cd /etc/netplan` then `sudo nano 00-installer-config.yaml` to edit the file we need to configure.
+
+Change the file from this 
+
+![image](https://github.com/user-attachments/assets/6504449c-58d0-4c11-91b9-700c49787eb2)
+
+To this
+
+![image](https://github.com/user-attachments/assets/e0ad3b09-fee1-40b7-beb6-7f38f6c32905)
+
+Then Ctrl+S and Ctrl+X
+
+Then run the command `sudo netplan apply`
+
+Change hostname and make user:
+
+![image](https://github.com/user-attachments/assets/8fad76c2-cdd9-4166-8580-6ad1cd6eb337)
+
+Let all the defults be used for user information
+
+![image](https://github.com/user-attachments/assets/599c44ae-2c98-4398-9048-7399e48bc01f)
+
+![image](https://github.com/user-attachments/assets/0196dbeb-511c-4565-afc0-42d82c6dbe48)
+
+Also run the command `sudo passed ainsley` and change your password
+
+Log in with named user:
+
+![image](https://github.com/user-attachments/assets/3a3d21d7-8635-495a-815e-6bb39b7ba490)
+
+Install Nginx:
+
+![image](https://github.com/user-attachments/assets/3d5a63e3-178e-445d-ac29-748ece042385)
+
+![image](https://github.com/user-attachments/assets/4394d72a-9432-4055-bf68-0ebb75dacff7)
+
+![image](https://github.com/user-attachments/assets/238ebf43-1c5f-44bd-b4a6-3b0651ef82c5)
+
+
+Web Server:
+
+![image](https://github.com/user-attachments/assets/aa1bdf03-eaa9-4852-bb7c-54de187a2bd7)
+
+![image](https://github.com/user-attachments/assets/312ebf3f-3beb-45e5-bdfe-d18f8213fe7d)
+
+Then Ctrl+S and Ctrl+X, followed by running the command `sudo systemctl restart nginx`
+
+
+## DHCP
+
+Network Adapters:
+
+![image](https://github.com/user-attachments/assets/edce1a8c-de45-450b-86fa-35ae64a2be56)
+
+
+
+
