@@ -92,6 +92,7 @@ Network Adapters:
 
 ![image](https://github.com/user-attachments/assets/ba3743b6-0754-4e7b-9799-d8372b7d02c7)
 
+
 Configure:
 
 Run the command `cd /etc/netplan` then `sudo nano 00-installer-config.yaml` to edit the file we need to configure.
@@ -120,9 +121,11 @@ Let all the defults be used for user information
 
 Also run the command `sudo passed ainsley` and change your password
 
+
 Log in with named user:
 
 ![image](https://github.com/user-attachments/assets/3a3d21d7-8635-495a-815e-6bb39b7ba490)
+
 
 Install Nginx:
 
@@ -142,12 +145,22 @@ Web Server:
 Then Ctrl+S and Ctrl+X, followed by running the command `sudo systemctl restart nginx`
 
 
+***
+
 ## DHCP
 
 Network Adapters:
 
 ![image](https://github.com/user-attachments/assets/edce1a8c-de45-450b-86fa-35ae64a2be56)
 
+
+Configure:
+
+Run the command `cd /etc/netplan` then `sudo nano 00-installer-config.yaml` to edit the file we need to configure.
+
+Change the file from this 
+
+![image](https://github.com/user-attachments/assets/a366f7e1-89e3-469c-8f2d-1a1deb7dd956)
 
 
 
