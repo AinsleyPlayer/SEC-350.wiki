@@ -158,9 +158,21 @@ Configure:
 
 Run the command `cd /etc/netplan` then `sudo nano 00-installer-config.yaml` to edit the file we need to configure.
 
-Change the file from this 
+Change the file to this
 
-![image](https://github.com/user-attachments/assets/a366f7e1-89e3-469c-8f2d-1a1deb7dd956)
+![image](https://github.com/user-attachments/assets/356bdfa1-01f6-45a1-a218-d93f37f5be0f)
+
+Then run the command `sudo netplan apply`
+
+
+Users and Names:
+
+![image](https://github.com/user-attachments/assets/83d43092-cce3-4588-aa1e-473fb151571b)
+
+
+DHCP Instillation:
+
+![image](https://github.com/user-attachments/assets/8da1110a-c959-4ba7-bd1f-bc6fd46a0211)
 
 
 
