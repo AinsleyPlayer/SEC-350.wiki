@@ -160,7 +160,7 @@ Run the command `cd /etc/netplan` then `sudo nano 00-installer-config.yaml` to e
 
 Change the file to this
 
-![image](https://github.com/user-attachments/assets/356bdfa1-01f6-45a1-a218-d93f37f5be0f)
+![image](https://github.com/user-attachments/assets/ab7fbcb3-f91d-416e-8be7-7e94d744480b)
 
 Then run the command `sudo netplan apply`
 
@@ -174,5 +174,9 @@ DHCP Instillation:
 
 ![image](https://github.com/user-attachments/assets/8da1110a-c959-4ba7-bd1f-bc6fd46a0211)
 
+![image](https://github.com/user-attachments/assets/4ab6f413-6fd1-4368-aeaf-b6213afaf39a)
 
+![image](https://github.com/user-attachments/assets/6c5e37c8-df52-4465-b054-0ab33797361f)
+
+![image](https://github.com/user-attachments/assets/b2dbe1ae-7544-4670-b0b7-c8444b9fdbdf)
 
