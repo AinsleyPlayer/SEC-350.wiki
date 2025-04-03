@@ -55,6 +55,10 @@ Configure:
 (take a snapshot)
 
 
+![image](https://github.com/user-attachments/assets/e50df5d1-7dff-4dbf-8a10-c66b637c41f6)
+![image](https://github.com/user-attachments/assets/8d4fc89c-1d67-49e7-84ff-54760c6bf5a7)
+![image](https://github.com/user-attachments/assets/47446d3c-f2c4-4e32-926b-b639448ff5cc)
+
 ***
 
 ## Travler - 
@@ -134,6 +138,10 @@ Install Nginx:
 ![image](https://github.com/user-attachments/assets/4394d72a-9432-4055-bf68-0ebb75dacff7)
 
 ![image](https://github.com/user-attachments/assets/238ebf43-1c5f-44bd-b4a6-3b0651ef82c5)
+
+
+
+![image](https://github.com/user-attachments/assets/0ade8139-6eba-40a4-9f4e-e852a938028e)
 
 
 Web Server:
