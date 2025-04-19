@@ -179,3 +179,7 @@ A screenshot similar to the one below that shows a ping from web01 to wazuh.
  
 export the firewall configurations at the end of week 3 for fw-mgmt and fw1.  The following command line will provide the most usable format.  Provide screenshots or links to your firewall configurations in github.
 
+![image](https://github.com/user-attachments/assets/8add6a8a-e866-49b0-bcc4-f56350d75113)
+
+![image](https://github.com/user-attachments/assets/6aa2686a-e7e8-42f1-923c-5ab57b99f110)
+
