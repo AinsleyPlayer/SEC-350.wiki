@@ -37,68 +37,7 @@ Extensibility: Integrates well with other tools and supports custom plugins.
 
 
 
-## Installation/Configuration (For Debian/Ubuntu Linux):
-
-To update the system run:
-
-‘sudo apt-get update’
-Next install this package: https://osquery.io/downloads 
-
-To start the interactive shell run the command: 
-
-‘osqueryi’
-
-
-
-https://osquery.readthedocs.io/en/latest/installation/install-windows/
-
-
-
-
-
-
-
-Run this command for your first query:
-
-SELECT * FROM users LIMIT 5;
-
-
-
-
-To install on Linux: https://osquery.readthedocs.io/en/stable/installation/install-linux/ 
-https://osquery.io/downloads 
-
-
-
-(or for daemon
-sudo cp /var/osquery/osquery.example.conf /var/osquery/osquery.conf
-sudo osqueryd --config_path /var/osquery/osquery.conf
-)
-Start OSQuery Daemon
-
-
-sudo systemctl start osqueryd
-sudo systemctl enable osqueryd
-
-
-To Access OSQuery Interactive Shell
-
-Osqueryi
-
-This command allows for SQL-like queries.
-
-
-
-To Configure OSQuery
-
-File Directory: /etc/osquery/osquery.conf
-
-This will lead you to the configuration file for OSQuery, which will allow for changes to be made for behavior, logging, etc.
-
-In addition, you can enable OSQuery Logging by configuring it to log specific files within the configuration file.
-
-
-
+## Configuration
 
 ***
 
