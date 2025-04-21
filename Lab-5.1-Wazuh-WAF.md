@@ -26,3 +26,5 @@ Once the installation has worked, make sure to delete, disable or discard rule 9
 
 ### Deliverable 1.  
 Restart httpd on web01.  Provide two screenshots similar to the ones below that shows that the security2_module is loaded.
+
+
