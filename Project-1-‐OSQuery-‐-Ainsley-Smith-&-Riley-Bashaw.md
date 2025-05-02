@@ -12,21 +12,21 @@ Your security engineering technical lead has asked you to investigate a potentia
 
 
 ### Deliverable 1.  
-A demonstration video that touches base on all your team tasks.  Provide a link to a highly professional video that the professor has access to.  Under no circumstances, upload a video directly to CANVAS unless using CANVAS studio.  If operating in a team, make sure both team members have a voice.
+A demonstration video that touches base on all your team tasks.  Provide a link to a highly professional video that the professor has access to.  Under no circumstances should, upload a video directly to CANVAS unless using CANVAS studio.  If operating in a team, make sure both team members have a voice.
 
 
 
 
-### Deliverable 2.  Provide a link to an exceptionally well prepared build document (this can be a google doc shared between team members or a github wiki entry) that covers the specific installation and configuration tasks associated with this project.
+### Deliverable 2.  Provide a link to an exceptionally well-prepared build document (this can be a Google Doc shared between team members or a GitHub wiki entry) that covers the specific installation and configuration tasks associated with this project.
 
 
-## What is OSQuery:
+## What is OSQuery?
 
-	OSQuery is an open-source tool that changes an operating system into a relational database that is high-performing. This tool allows users to write SQL-like queries to monitor and explore system data such as network connections, and hardware events. OSQuery also generates tables that can showcase system information such as users or hardware that is currently connected to the device.
+	OSQuery is an open-source tool that changes an operating system into a relational database that is high-performing. This tool allows users to write SQL-like queries to monitor and explore system data such as network connections and hardware events. OSQuery also generates tables that can showcase system information, such as users or hardware that is currently connected to the device.
 
 ## What does it do:
 
-OSQuery is meant to query your devices like a database. In this sense, it allows you to use SQL-like queries that provide detailed information on your devices. It allows you to monitor and analyze system data, logs, networking info, as well as structure this information in a digestible manner. Some main uses for this tool are for system auditing, security monitoring, compliance reporting, and incident response.
+OSQuery is meant to query your devices like a database. In this sense, it allows you to use SQL-like queries that provide detailed information on your devices. It allows you to monitor and analyze system data, logs, and networking info, as well as structure this information in a digestible manner. Some main uses for this tool are for system auditing, security monitoring, compliance reporting, and incident response.
 
 ## Features:
 
@@ -98,6 +98,32 @@ Configure the default Wazuh config file at the bottom.
 ![image](https://github.com/user-attachments/assets/19dc3677-8495-4786-82bc-5b65c0623cfe)
 
 
+# Issues and Troubleshooting:
+
+We ran into severe and an unlimited number of issues during the project. There was no issue downloading Osquery or understanding how to change the files in regards to that, but Wazuh became completely broken beyond all repair. 
+
+We had tried combing through our firewalls, any and all configuration files, and spent hours doing and redoing commands in the hope that it would work. 
+
+Things that we tried(but not limited to)
+
+- Deleting OSquery and redownloading and configuring it several times
+- Changing and combing through all net rules
+- Changing and combing through all LAN rules
+- Changing and combing through all WAN rules
+- Changing and combing through all DMZ rules
+- Changing and combing through all MGMT rules
+- Updating Wazuh servers 
+- Updating the entirety of the system
+- Look through error logs
+- Changing API rules and configurations within Wazuh and on the dashboard (wazuh-agent didn't work on Ainsley's box whatsoever, but the dashboard was accessible)
+- Going back to previous snapshots to see if it was a different configuration issue
+- Changing RIP rules 
+- Checking every network configuration
+- Checking every eth connection
+- Checking the hardware of the boxes
+- Reconfiguring ports
+- Removing and reinstating IP addresses
+- Etc
 
 
 
