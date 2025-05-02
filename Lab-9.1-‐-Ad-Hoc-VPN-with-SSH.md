@@ -59,3 +59,11 @@ Now we need to add firewall rules to our firewall.
 
 
 ![image](https://github.com/user-attachments/assets/9cea19a0-22e0-4fda-a36e-82c31cbeab12)
+
+
+RDC
+
+![image](https://github.com/user-attachments/assets/57208ea5-778b-4de4-9ca2-0896295481a9)
+
+
+![image](https://github.com/user-attachments/assets/4bd36fe5-557a-42bc-ab94-2e2620c24a21)
