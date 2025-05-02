@@ -1,11 +1,14 @@
-![image](https://github.com/user-attachments/assets/1d09f58b-1ca3-4032-b559-4b6a3b0d9538)
+Ainsley Smith and Riley Bashaw
 
-![image](https://github.com/user-attachments/assets/ba052536-d680-487b-8e39-a43d17b69b9e)
+For this project, we used the following references:
 
-![image](https://github.com/user-attachments/assets/2940cc25-fdc5-415e-ba9e-c6e472e3542d)
-
-![image](https://github.com/user-attachments/assets/f479fbfa-03d3-4606-be38-f843618f3ae0)
+https://www.digitalocean.com/community/tutorials/how-to-set-up-and-configure-an-openvpn-server-on-centos-7
 
 
+![image](https://github.com/user-attachments/assets/7fbcdb4d-ae91-494c-9f38-1f4f9d9ab517)
 
-![image](https://github.com/user-attachments/assets/7b964072-ad04-4aa3-ae81-f10e05f5a741)
+
+![image](https://github.com/user-attachments/assets/697ac86f-fad3-4c59-a832-d5d7fff7e5d4)
+
+
+![image](https://github.com/user-attachments/assets/d60bace4-d362-4dfd-969b-106a0c379785)
