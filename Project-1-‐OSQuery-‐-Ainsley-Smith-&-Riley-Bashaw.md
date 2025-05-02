@@ -39,6 +39,70 @@ Extensibility: Integrates well with other tools and supports custom plugins.
 
 ## Configuration
 
+## Step 1:
+
+Download via this link and install.
+
+https://pkg.osquery.io/windows/osquery-4.8.0.msi
+
+
+## Step 2:
+
+Then, configure the config file.
+
+nano /etc/osquery/osquery.conf
+
+{
+    "options": {
+        "config_plugin": "filesystem",
+        "logger_plugin": "filesystem",
+        "utc": "true"
+    },
+
+    "schedule": {
+        "system_info": {
+        "query": "SELECT hostname, cpu_brand, physical_memory FROM system_info;",
+        "interval": 3600
+        },
+        "high_load_average": {
+        "query": "SELECT period, average, '70%' AS 'threshold' FROM load_average WHERE period = '15m' AND average > '0.7';",
+        "interval": 900,
+        "description": "Report if load charge is over 70 percent."
+        },
+        "low_free_memory": {
+        "query": "SELECT memory_total, memory_free, CAST(memory_free AS real) / memory_total AS memory_free_perc, '10%' AS threshold FROM memory_info WHERE memory_free_perc < 0.1;",
+        "interval": 1800,
+        "description": "Free RAM is under 10%."
+        }
+    },
+
+    "packs": {
+        "osquery-monitoring": "/usr/share/osquery/packs/osquery-monitoring.conf",
+        "incident-response": "/usr/share/osquery/packs/incident-response.conf",
+        "it-compliance": "/usr/share/osquery/packs/it-compliance.conf",
+        "vuln-management": "/usr/share/osquery/packs/vuln-management.conf",
+        "hardware-monitoring": "/usr/share/osquery/packs/hardware-monitoring.conf",
+        "ossec-rootkit": "/usr/share/osquery/packs/ossec-rootkit.conf"
+    }
+}
+
+## Step 3:
+Then, turn on the system.
+
+![image](https://github.com/user-attachments/assets/f8457695-9c99-48ce-a7fa-293c5624ee09)
+
+## Step 4:
+
+Configure the default Wazuh config file at the bottom.
+
+![image](https://github.com/user-attachments/assets/19dc3677-8495-4786-82bc-5b65c0623cfe)
+
+
+
+
+
+
+
 ***
 
 ## Pros:
@@ -74,3 +138,4 @@ https://best-of-web.builder.io/library/osquery/osquery
 https://stackshare.io/stackups/osquery-vs-wazuh
 
 
+https://github.com/OpenSecureCo/Demos/blob/main/Osquery
