@@ -1,9 +1,11 @@
-Start off by enabeling Remote Desktop on your MGMT02 VM
+Ainsley Smith and Riley Bashaw
+
+Start off by enabling Remote Desktop on your MGMT02 VM
 
 ![image](https://github.com/user-attachments/assets/750ddc18-5d89-4cfe-8b44-81f0e2f46d68)
 
 
-We need to let it through firewall.
+We need to let it through the firewall.
 
 ![image](https://github.com/user-attachments/assets/344998b1-81cd-4472-bcba-3181ead5562d)
 
