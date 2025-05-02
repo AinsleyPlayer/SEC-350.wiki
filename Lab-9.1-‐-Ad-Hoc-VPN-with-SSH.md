@@ -63,6 +63,9 @@ Now we need to add firewall rules to our firewall.
 
 RDC
 
+![image](https://github.com/user-attachments/assets/4eaf7f60-03ca-4517-96af-c1003f945a84)
+
+
 ![image](https://github.com/user-attachments/assets/57208ea5-778b-4de4-9ca2-0896295481a9)
 
 
